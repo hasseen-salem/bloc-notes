@@ -145,17 +145,6 @@ flutter run                # Choisir l'appareil
 
 ---
 
-## 👥 Membres du groupe
-
-| Matricule |
-|-----------|
-| 24107 |
-| 24110 |
-| 24119 |
-| 24120 |
-
----
-
 ## 🎓 Informations pédagogiques
 
 - **Matière** : Développement Mobile
